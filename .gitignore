@@ -1,0 +1,17 @@
+# Raw source clips, uncompressed reference frames, and design captures
+clip1 frame.zip/
+clip 2frame.zip/
+clip 3frame.zip/
+flowclip frame/
+*.mp4
+car image.png
+E1.png
+E2.png
+k1.png
+k2.png
+k3.png
+k4.png
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
